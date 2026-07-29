@@ -1,0 +1,24 @@
+{
+  "name": "oja-app",
+  "version": "1.0.0",
+  "description": "اوجا — دستیار مطالعه کنکور (نسخهٔ اندروید با Capacitor)",
+  "main": "www/index.html",
+  "private": true,
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android",
+    "assets": "capacitor-assets generate --android",
+    "build:apk": "cd android && gradlew.bat assembleDebug || ./gradlew assembleDebug",
+    "build:aab": "cd android && gradlew.bat bundleRelease || ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
+    "@capacitor/splash-screen": "^7.0.3",
+    "@capacitor/status-bar": "^7.0.3"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.4.3"
+  }
+}
